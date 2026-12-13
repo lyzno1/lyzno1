@@ -11,7 +11,7 @@ I work mainly with **React and TypeScript**, across component architecture, acce
 
 ### Selected Writing
 
-- [Base UI 的 detached triggers](https://yyh.moe/base-ui-detached-triggers/) — moving popup trigger state out of components with `createHandle()`
+- [Detached triggers in Base UI](https://yyh.moe/en/base-ui-detached-triggers/) ([中文](https://yyh.moe/base-ui-detached-triggers/)) — moving popup trigger state out of components with `createHandle()`
 - [Next.js 的 loading.tsx 为什么请求再快也会出现](https://yyh.moe/nextjs-loading-tsx/) — tracing React transitions and route-level Suspense boundaries in source
 
 More notes and essays at [yyh.moe](https://yyh.moe).
