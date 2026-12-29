@@ -1,12 +1,11 @@
 ## 👋 Hi, I'm yyh
 
-I'm a frontend engineer working on **product infrastructure** at [LangGenius](https://github.com/langgenius) (Dify) — the shared systems that make complex web products easier to build and evolve.
+I'm a frontend engineer working on **product infrastructure** — the shared systems that make complex web products easier to build and evolve.
 
 I work mainly with **React and TypeScript**, across component architecture, accessible UI, state management, testing, CI, and developer tooling. I care about **clear ownership, observable behavior, and maintainable systems** — not abstractions that only look good on paper.
 
 ### Open Source
 
-- Core frontend work on [langgenius/dify](https://github.com/langgenius/dify)
 - Regular contributor to [mui/base-ui](https://github.com/mui/base-ui), plus occasional fixes in [vite-plus](https://github.com/voidzero-dev/vite-plus), [vinext](https://github.com/cloudflare/vinext), and the React/TS ecosystem
 
 ### Selected Writing
